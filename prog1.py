@@ -1,0 +1,10 @@
+spice_mix=set()
+print(f"Initial spice mix id: {id(spice_mix)} ")
+print(f"Initial spice mix id: {(spice_mix)} ")
+spice_mix.add("curry")
+spice_mix.add("cumin")
+print(f"Spice mix id after adding curry and cumin: {(spice_mix)} ")
+print(f"Spice mix id after adding curry and cumin: {id(spice_mix)} ")
+print(f"Spice mix id after adding curry and cumin: {spice_mix} ")   
+print(f"Spice mix id after adding curry and cumin: {id(spice_mix)} ")   
+# code for switch case 
